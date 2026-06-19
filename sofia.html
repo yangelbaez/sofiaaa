@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Sofía ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:'Trebuchet MS',sans-serif;
+    background:linear-gradient(-45deg,#ff4e8a,#ff7eb3,#ff758c,#ff4d6d);
+    background-size:400% 400%;
+    animation:fondo 12s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:30px 15px;
+    position:relative;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.carta{
+    width:100%;
+    max-width:800px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 40px rgba(255,255,255,.25);
+    animation:entrada 2s ease;
+    z-index:2;
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    font-size:clamp(2.5rem,7vw,4.5rem);
+    margin-bottom:15px;
+    animation:latido 1.3s infinite;
+}
+
+@keyframes latido{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+.subtitulo{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+p{
+    font-size:clamp(1rem,3vw,1.25rem);
+    line-height:1.9;
+    margin:15px 0;
+}
+
+h2{
+    margin:25px 0;
+    font-size:clamp(1.8rem,5vw,3rem);
+}
+
+.cajita{
+    margin-top:30px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,.12);
+}
+
+.cajita h3{
+    margin-bottom:15px;
+}
+
+.firma{
+    margin-top:35px;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.corazon{
+    position:fixed;
+    bottom:-50px;
+    color:white;
+    animation:subir linear infinite;
+    pointer-events:none;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+.estrella{
+    position:fixed;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:brillo 3s infinite;
+}
+
+@keyframes brillo{
+    0%,100%{
+        opacity:.2;
+    }
+    50%{
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+    <h1>❤️ Sofía ❤️</h1>
+
+    <div class="subtitulo">
+        Una pequeña página hecha especialmente para ti ✨
+    </div>
+
+    <p>
+        Sofía, quería dedicarte este pequeño espacio para expresarte algo
+        que llevo guardado en mi corazón.
+    </p>
+
+    <p>
+        Tal vez nunca encuentre las palabras perfectas para describir todo
+        lo que significas para mí, pero aun así quería intentarlo.
+    </p>
+
+    <p>
+        Admiro tu forma de ser, tu sonrisa, tu personalidad y esa manera
+        tan especial que tienes de iluminar los días de quienes te rodean.
+    </p>
+
+    <p>
+        Has logrado ocupar un lugar muy importante en mi corazón,
+        y por eso hoy quiero decirte algo que nace desde lo más sincero de mí.
+    </p>
+
+    <h2>✨ Te Amo ✨</h2>
+
+    <p>
+        No escribo esto esperando nada a cambio.
+        Solo quería que supieras la verdad sobre mis sentimientos.
+    </p>
+
+    <p>
+        Respeto completamente tus decisiones, tu vida y el camino que has elegido.
+        Lo más importante para mí siempre será verte feliz.
+    </p>
+
+    <p>
+        Pase lo que pase, siempre recordaré los momentos, las conversaciones
+        y todo aquello que me hizo admirarte cada día más.
+    </p>
+
+    <div class="cajita">
+
+        <h3>💌 Un mensaje especial 💌</h3>
+
+        <p>
+            Hay personas que pasan por nuestra vida y se olvidan.
+        </p>
+
+        <p>
+            Y hay otras que dejan una huella imposible de borrar.
+        </p>
+
+        <p>
+            Tú eres una de esas personas.
+        </p>
+
+        <p>
+            Gracias por existir, por ser quien eres y por haber formado parte
+            de mis pensamientos, mis sonrisas y mis mejores recuerdos.
+        </p>
+
+        <p>
+            Mi deseo siempre será que seas feliz y que cumplas todos tus sueños.
+        </p>
+
+    </div>
+
+    <div class="firma">
+        ❤️ Con mucho cariño ❤️
+        <br><br>
+        Yangel
+    </div>
+
+</div>
+
+<script>
+
+// Corazones flotando
+function crearCorazon(){
+    const corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerHTML = "❤️";
+
+    corazon.style.left = Math.random()*100 + "vw";
+    corazon.style.fontSize = (15 + Math.random()*35) + "px";
+    corazon.style.animationDuration = (5 + Math.random()*5) + "s";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },10000);
+}
+
+setInterval(crearCorazon,250);
+
+// Estrellas
+for(let i=0;i<120;i++){
+    const estrella = document.createElement("div");
+    estrella.className = "estrella";
+
+    estrella.style.left = Math.random()*100 + "vw";
+    estrella.style.top = Math.random()*100 + "vh";
+    estrella.style.animationDelay = Math.random()*3 + "s";
+
+    document.body.appendChild(estrella);
+}
+
+</script>
+
+</body>
+</html>
